@@ -165,6 +165,7 @@ Fly Agent supports businesses with multiple locations:
 
 ## Support
 
+- Report issues: [GitHub Issues](https://github.com/ZoomLocal-Tech/fly-agent-proxy/issues)
 - Email: support@fly-social.com
 
 ## License
