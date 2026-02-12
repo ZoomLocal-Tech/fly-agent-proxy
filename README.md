@@ -14,7 +14,7 @@ npm install -g fly-agent-mcp
 
 ### 1. Get your API Key
 
-1. Log in to [fly-social.com](https://app.fly-social.com)
+1. Log in to [fly-social.com](https://fly-social.com/fly-app)
 2. Go to Settings → Integrations → API Keys
 3. Generate a new API key (starts with `fly_sk_...`)
 
