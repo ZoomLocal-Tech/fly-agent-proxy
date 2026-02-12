@@ -1,6 +1,6 @@
 {
   "name": "fly-agent-mcp",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "MCP proxy for Fly Agent - AI-powered Google Business Profile management for Local SEO",
   "main": "index.js",
   "type": "module",
