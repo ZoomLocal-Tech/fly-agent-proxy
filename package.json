@@ -32,8 +32,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ZoomLocal-Tech/fly-agent"
+    "url": "https://github.com/ZoomLocal-Tech/fly-agent-mcp"
   },
+  "bugs": {
+    "url": "https://github.com/ZoomLocal-Tech/fly-agent-mcp/issues"
+  },
+  "homepage": "https://github.com/ZoomLocal-Tech/fly-agent-mcp#readme",
   "engines": {
     "node": ">=18.0.0"
   },
