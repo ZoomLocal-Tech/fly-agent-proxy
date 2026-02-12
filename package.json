@@ -1,0 +1,43 @@
+{
+  "name": "fly-agent-mcp",
+  "version": "1.2.0",
+  "description": "MCP proxy for Fly Agent - AI-powered Google Business Profile management for Local SEO",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "fly-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "fly-agent",
+    "claude",
+    "google-business-profile",
+    "gbp",
+    "local-seo",
+    "gmb",
+    "review-management",
+    "google-profile-protection",
+    "performance-reporting",
+    "review-insights",
+    "local-rank-tracker",
+    "ai-agent",
+    "chatgpt",
+    "gemini"
+  ],
+  "author": "Fly Social",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZoomLocal-Tech/fly-agent"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
